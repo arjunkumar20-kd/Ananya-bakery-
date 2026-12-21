@@ -2,9 +2,9 @@
 
 A premium, mobile-first single-page website for Ananya Bakery. Customers can see the menu, build a custom cake order and send it on WhatsApp.
 
-**Preview:** https://pv-976321cda18e-a37l-ae7919e9-0fe3-4eeb-9fa3-9d7be64ab86f.freebuff.site/
+**Preview:** https://ananya-bakery-ou281z-preview.freebuff.site/
 
-> The preview link works while the preview server is running. To publish the site for good, connect this repo to a static host such as GitHub Pages, Netlify or Vercel.
+> This preview link is public. Share it with anyone.
 
 ## Features
 
